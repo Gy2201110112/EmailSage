@@ -1,0 +1,86 @@
+# 环境变量文件 - 包含API密钥、密码等敏感信息
+.env
+.env.local
+.env.*.local
+
+# Python缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 虚拟环境
+venv/
+env/
+ENV/
+
+# IDE配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 日志文件
+*.log
+logs/
+
+# 本地状态文件
+*.state.json
+.repo_state.json
+.email_sage_state.json
+
+# 邮件内容缓存
+my_paper_repo/
+
+# 运行追踪文件（可能包含敏感信息）
+runs/
+trace.jsonl
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.temp
+
+# 配置文件（可能包含敏感信息）
+config.json
+config.local.json
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# 证书和密钥文件
+*.pem
+*.key
+*.crt
+*.p12
+
+# 备份文件
+*.bak
+*.backup
+
+# 依赖锁文件（可选，根据项目需要）
+# poetry.lock
+# Pipfile.lock
